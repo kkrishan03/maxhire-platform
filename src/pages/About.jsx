@@ -129,7 +129,7 @@ export default function About() {
                 { label: "Legal Name", value: company.legalName },
                 { label: "CIN", value: company.cin },
                 { label: "Established", value: company.established },
-                { label: "Director", value: company.director },
+                { label: "Directors", value: company.directors },
                 { label: "Location", value: company.location },
                 { label: "Focus", value: "BFSI Recruitment, HR Consulting, Training & Counseling" },
               ].map((row) => (

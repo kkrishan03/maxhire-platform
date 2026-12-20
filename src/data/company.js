@@ -8,6 +8,7 @@
   cin: "U78300RJ2025PTC101285",
   established: "March 27, 2025",
   director: "Mr. Mukesh Jangid",
+  directors: "Mukesh Jangid & Madhu Jangid",
   phone: "+91 98280 52812",
   phone2: "+91 93512 18844",
   email: "Mukesh.jangid@maxhire.co.in",
